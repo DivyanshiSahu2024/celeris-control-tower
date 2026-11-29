@@ -1,0 +1,354 @@
+{
+  "issues": [
+    {
+      "file": "train.csv",
+      "issue_type": "Non-ISO date format",
+      "rows_affected": 9967,
+      "classification": "error",
+      "action": "Parsed 7 formats into YYYY-MM",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Impossible Date (e.g. year 2062)",
+      "rows_affected": 30,
+      "classification": "error",
+      "action": "Replaced by Load_Timestamp month - 1 (loads always occur 1 month after Date)",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Month disagrees with Date",
+      "rows_affected": 246,
+      "classification": "error",
+      "action": "Recomputed from Date (rule 1)",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "SKU_ID format variants",
+      "rows_affected": 3741,
+      "classification": "error",
+      "action": "Normalised to AAA-NNN",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Region label variants",
+      "rows_affected": 5992,
+      "classification": "error",
+      "action": "Mapped to 6 canonical regions",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Sales_Channel label variants",
+      "rows_affected": 3745,
+      "classification": "error",
+      "action": "Mapped to 4 canonical channels",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Customer_Name variants/typos",
+      "rows_affected": 2490,
+      "classification": "error",
+      "action": "Mapped to 12 canonical customers (case/spacing/'Inc.'/typos)",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing Product_Family",
+      "rows_affected": 1252,
+      "classification": "error",
+      "action": "Filled from sku_master",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing SKU_Description",
+      "rows_affected": 996,
+      "classification": "error",
+      "action": "Filled from sku_master",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Business_Unit contradicts sku_master",
+      "rows_affected": 534,
+      "classification": "master-data conflict",
+      "action": "Used family->BU mapping from transactions (each family has exactly one BU); master row(s) wrong",
+      "note": "e.g. PMP-004"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Duplicate Record_ID (double load)",
+      "rows_affected": 3682,
+      "classification": "error",
+      "action": "Kept row with latest Load_Timestamp (rule 2)",
+      "note": "732 pairs had differing values"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Units with thousands separator",
+      "rows_affected": 44,
+      "classification": "error",
+      "action": "Parsed numerically",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Units placeholder '-'",
+      "rows_affected": 217,
+      "classification": "error",
+      "action": "Treated as missing (not zero)",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing Units_Sold",
+      "rows_affected": 3544,
+      "classification": "error",
+      "action": "Recovered from Revenue/price where possible, else marked missing",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing Revenue_USD",
+      "rows_affected": 380,
+      "classification": "error",
+      "action": "Recomputed as Units x price",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing Region",
+      "rows_affected": 942,
+      "classification": "error",
+      "action": "Recovered 942 by matching SKU+channel+customer to the one region with no row that month",
+      "note": "0 unresolved -> dropped from SKU-Region series (kept in totals audit)"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Price in cents (x100)",
+      "rows_affected": 614,
+      "classification": "error",
+      "action": "Price / 100; revenue was already USD",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Price in EUR (Europe Direct OEM, Q1 2022; ~0.89x list)",
+      "rows_affected": 498,
+      "classification": "error",
+      "action": "Replaced by USD list price; revenue recomputed",
+      "note": "currency mistake"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Unit-of-measure error: India Aftermarket H2 2021 sold in 10-packs (price x10, units /10)",
+      "rows_affected": 385,
+      "classification": "error",
+      "action": "Units x10, price /10; revenue unchanged",
+      "note": "unit mistake"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Zero price with non-zero/missing units",
+      "rows_affected": 962,
+      "classification": "error",
+      "action": "Price restored from list-price table",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Zero-order rows carry price 0 (price is per SKU, rule 4)",
+      "rows_affected": 35390,
+      "classification": "inconsistency",
+      "action": "Price set to list price; units and revenue stay 0 (zero = no order)",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Units inflated x10/x100 (units x price != revenue)",
+      "rows_affected": 368,
+      "classification": "error",
+      "action": "Units = Revenue/price",
+      "note": "unit mistake"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Revenue inflated x10",
+      "rows_affected": 425,
+      "classification": "error",
+      "action": "Revenue recomputed = Units x price",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Units x price != revenue (other)",
+      "rows_affected": 312,
+      "classification": "error",
+      "action": "Units = Revenue/price where that is a whole number (30 rows), else revenue recomputed = units x price",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing units recovered from revenue/price",
+      "rows_affected": 2545,
+      "classification": "error",
+      "action": "Units = round(Revenue/price)",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Units still missing after recovery",
+      "rows_affected": 999,
+      "classification": "missing",
+      "action": "Left missing (NOT zero, rule 3); imputed later as demand estimate",
+      "note": ""
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Negative units (sign error)",
+      "rows_affected": 491,
+      "classification": "error",
+      "action": "Absolute value; magnitudes match series level",
+      "note": ""
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue_type": "Duplicate month (conflicting values)",
+      "rows_affected": 1,
+      "classification": "error",
+      "action": "Kept the later row (consistent with latest-load rule); both rows were plausible",
+      "note": ""
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue_type": "Unit error: Auto_Production_YoY_Pct as fraction in 2019",
+      "rows_affected": 12,
+      "classification": "error",
+      "action": "x100 (percent)",
+      "note": ""
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue_type": "Decimal-shift outlier (PMI 4.79 vs ~47)",
+      "rows_affected": 1,
+      "classification": "error",
+      "action": "x10",
+      "note": "neighbours 47.2/46.1"
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue_type": "Missing indicator values",
+      "rows_affected": 5,
+      "classification": "error",
+      "action": "Linear interpolation between neighbouring months",
+      "note": ""
+    },
+    {
+      "file": "inventory_stockouts.csv",
+      "issue_type": "Zero requested and carried units",
+      "rows_affected": 825,
+      "classification": "note",
+      "action": "Kept; not informative",
+      "note": ""
+    },
+    {
+      "file": "sku_master.csv",
+      "issue_type": "Launch_Date later than first sale",
+      "rows_affected": 1,
+      "classification": "master-data conflict",
+      "action": "Launch moved back to first observed sale month",
+      "note": "BSS-018"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing rows inside lifecycle window (not zero)",
+      "rows_affected": 982,
+      "classification": "missing",
+      "action": "Kept as missing (NaN) in the grid; imputed in the anomaly stage, never set to 0",
+      "note": ""
+    },
+    {
+      "file": "inventory_stockouts.csv",
+      "issue_type": "Cleaned units differ from Shipped_Units (mostly 10-pack rounding)",
+      "rows_affected": 36,
+      "classification": "error",
+      "action": "Units_Sold set to Shipped_Units (file defines what train should show)",
+      "note": ""
+    },
+    {
+      "file": "inventory_stockouts.csv",
+      "issue_type": "Missing Units/row recovered from Shipped_Units",
+      "rows_affected": 46,
+      "classification": "error",
+      "action": "Units_Sold = Shipped_Units",
+      "note": ""
+    }
+  ],
+  "summary": {
+    "train_rows_raw": 248248,
+    "train_nulls_raw": {
+      "Record_ID": 0,
+      "Date": 0,
+      "Year": 0,
+      "Month": 0,
+      "Product_Family": 1252,
+      "Business_Unit": 0,
+      "SKU_ID": 0,
+      "SKU_Description": 996,
+      "Customer_Name": 0,
+      "Sales_Channel": 0,
+      "Region": 952,
+      "Units_Sold": 3362,
+      "Unit_Price_USD": 0,
+      "Revenue_USD": 383,
+      "Load_Timestamp": 0
+    },
+    "macro_rows_raw": 114,
+    "stockout_rows": 5830,
+    "clean_tx_rows": 244566,
+    "grid_rows": 245548,
+    "before_after": {
+      "distinct_region_labels": [
+        29,
+        6
+      ],
+      "distinct_channel_labels": [
+        17,
+        4
+      ],
+      "distinct_sku_strings": [
+        2659,
+        598
+      ],
+      "distinct_customer_strings": [
+        220,
+        12
+      ],
+      "distinct_date_formats": [
+        7,
+        1
+      ],
+      "duplicate_record_ids": [
+        3682,
+        0
+      ],
+      "negative_units": [
+        497,
+        0
+      ],
+      "missing_units": [
+        3580,
+        1935
+      ],
+      "rows": [
+        248248,
+        245548
+      ]
+    }
+  }
+}

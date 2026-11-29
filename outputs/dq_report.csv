@@ -1,0 +1,37 @@
+file,issue_type,rows_affected,classification,action,note
+train.csv,Non-ISO date format,9967,error,Parsed 7 formats into YYYY-MM,
+train.csv,Impossible Date (e.g. year 2062),30,error,Replaced by Load_Timestamp month - 1 (loads always occur 1 month after Date),
+train.csv,Month disagrees with Date,246,error,Recomputed from Date (rule 1),
+train.csv,SKU_ID format variants,3741,error,Normalised to AAA-NNN,
+train.csv,Region label variants,5992,error,Mapped to 6 canonical regions,
+train.csv,Sales_Channel label variants,3745,error,Mapped to 4 canonical channels,
+train.csv,Customer_Name variants/typos,2490,error,Mapped to 12 canonical customers (case/spacing/'Inc.'/typos),
+train.csv,Missing Product_Family,1252,error,Filled from sku_master,
+train.csv,Missing SKU_Description,996,error,Filled from sku_master,
+train.csv,Business_Unit contradicts sku_master,534,master-data conflict,Used family->BU mapping from transactions (each family has exactly one BU); master row(s) wrong,e.g. PMP-004
+train.csv,Duplicate Record_ID (double load),3682,error,Kept row with latest Load_Timestamp (rule 2),732 pairs had differing values
+train.csv,Units with thousands separator,44,error,Parsed numerically,
+train.csv,Units placeholder '-',217,error,Treated as missing (not zero),
+train.csv,Missing Units_Sold,3544,error,"Recovered from Revenue/price where possible, else marked missing",
+train.csv,Missing Revenue_USD,380,error,Recomputed as Units x price,
+train.csv,Missing Region,942,error,Recovered 942 by matching SKU+channel+customer to the one region with no row that month,0 unresolved -> dropped from SKU-Region series (kept in totals audit)
+train.csv,Price in cents (x100),614,error,Price / 100; revenue was already USD,
+train.csv,"Price in EUR (Europe Direct OEM, Q1 2022; ~0.89x list)",498,error,Replaced by USD list price; revenue recomputed,currency mistake
+train.csv,"Unit-of-measure error: India Aftermarket H2 2021 sold in 10-packs (price x10, units /10)",385,error,"Units x10, price /10; revenue unchanged",unit mistake
+train.csv,Zero price with non-zero/missing units,962,error,Price restored from list-price table,
+train.csv,"Zero-order rows carry price 0 (price is per SKU, rule 4)",35390,inconsistency,Price set to list price; units and revenue stay 0 (zero = no order),
+train.csv,Units inflated x10/x100 (units x price != revenue),368,error,Units = Revenue/price,unit mistake
+train.csv,Revenue inflated x10,425,error,Revenue recomputed = Units x price,
+train.csv,Units x price != revenue (other),312,error,"Units = Revenue/price where that is a whole number (30 rows), else revenue recomputed = units x price",
+train.csv,Missing units recovered from revenue/price,2545,error,Units = round(Revenue/price),
+train.csv,Units still missing after recovery,999,missing,"Left missing (NOT zero, rule 3); imputed later as demand estimate",
+train.csv,Negative units (sign error),491,error,Absolute value; magnitudes match series level,
+macro_indicators.csv,Duplicate month (conflicting values),1,error,Kept the later row (consistent with latest-load rule); both rows were plausible,
+macro_indicators.csv,Unit error: Auto_Production_YoY_Pct as fraction in 2019,12,error,x100 (percent),
+macro_indicators.csv,Decimal-shift outlier (PMI 4.79 vs ~47),1,error,x10,neighbours 47.2/46.1
+macro_indicators.csv,Missing indicator values,5,error,Linear interpolation between neighbouring months,
+inventory_stockouts.csv,Zero requested and carried units,825,note,Kept; not informative,
+sku_master.csv,Launch_Date later than first sale,1,master-data conflict,Launch moved back to first observed sale month,BSS-018
+train.csv,Missing rows inside lifecycle window (not zero),982,missing,"Kept as missing (NaN) in the grid; imputed in the anomaly stage, never set to 0",
+inventory_stockouts.csv,Cleaned units differ from Shipped_Units (mostly 10-pack rounding),36,error,Units_Sold set to Shipped_Units (file defines what train should show),
+inventory_stockouts.csv,Missing Units/row recovered from Shipped_Units,46,error,Units_Sold = Shipped_Units,

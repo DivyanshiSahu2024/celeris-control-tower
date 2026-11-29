@@ -1,0 +1,20 @@
+level,event_id,anomaly_type,classification,scope,window,estimated_impact,reason,action
+event,EA-SEMI,Semiconductor shortage,real event (supply constraint),"Electrical Assemblies, all regions",2021-03..2022-09,shipped ~63% of requested,Allocation below customer demand,Unconstrained demand estimated
+event,COVID-19,Pandemic,real event,Region windows (+3m recovery),2020-02..2020-09,-35% to -85% in lockdown months,Lockdowns,Excluded from fit
+event,ERP-LATAM,ERP data loss,error,Latin America,2023-03..2023-05,27% of rows have blank units (normal 0.6%); volumes of the rest unchanged,Transactions not migrated,"Blank units imputed, weight 0"
+event,STRIKE-NEXON,Customer strike,real event,Nexon Motor Group | Europe,2023-10..2023-11,-77% to -80%,Strike,Excluded from fit
+event,REDSEA,Logistics timing shift,real event,"Export, Europe + MEA",2024-01..2024-03,"-31%, -32%, +32% (catch-up)",Shipping delays,Excluded from fit
+event,HELIOS-LINE,Structural level shift,"real, permanent",Helios Auto Parts | India,2025-09..,x1.27 vs peer customers in India,Second assembly line,Kept; level-shift flag as feature
+event,MEA-RAMP,Market entry,structural,Middle East & Africa,2022-01..2022-12,15% -> 100% of mature volume,New region,Weight 0 in 2022
+event,EARLYBUY-2022,Early buying,real event,Brake & Safety Systems,2022-11..2023-01,"Nov x1.14, Dec x1.27, Jan x0.98",9% price rise announced 15-Nov-2022,Deflated
+event,EARLYBUY-2022,Early buying,real event,Chassis & Structural,2022-11..2023-01,"Nov x1.09, Dec x1.33, Jan x0.99",9% price rise announced 15-Nov-2022,Deflated
+event,EARLYBUY-2022,Early buying,real event,Electrical Assemblies,2022-11..2023-01,"Nov x1.06, Dec x1.13, Jan x0.88",9% price rise announced 15-Nov-2022,Deflated
+event,EARLYBUY-2022,Early buying,real event,Hydraulic Systems,2022-11..2023-01,"Nov x0.98, Dec x1.13, Jan x0.84",9% price rise announced 15-Nov-2022,Deflated
+event,EARLYBUY-2022,Early buying,real event,Powertrain Components,2022-11..2023-01,"Nov x0.99, Dec x1.22, Jan x0.92",9% price rise announced 15-Nov-2022,Deflated
+event,EARLYBUY-2022,Early buying,real event,Precision Machined Parts,2022-11..2023-01,"Nov x1.04, Dec x1.22, Jan x0.90",9% price rise announced 15-Nov-2022,Deflated
+event,EARLYBUY-2022,Early buying,real event,Thermal Management,2022-11..2023-01,"Nov x1.04, Dec x1.22, Jan x0.92",9% price rise announced 15-Nov-2022,Deflated
+event,Hannover Messe 2024-04,No measurable effect,not an anomaly,-,-,within normal variation,Tested vs control / yoy,Ignored
+event,CRM upgrade 2025-02,No measurable effect,not an anomaly,-,-,within normal variation,Tested vs control / yoy,Ignored
+event,Dealer conference India 2026-09,No measurable effect,not an anomaly,-,-,within normal variation,Tested vs control / yoy,Ignored
+event,New APAC sales director 2023-07,No measurable effect,not an anomaly,-,-,within normal variation,Tested vs control / yoy,Ignored
+event,Catalogue rebrand 2019-10,No measurable effect,not an anomaly,-,-,within normal variation,Tested vs control / yoy,Ignored

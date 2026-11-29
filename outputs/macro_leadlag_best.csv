@@ -1,0 +1,137 @@
+kind,group,indicator,best_lag,best_corr,n,period,lag_early,corr_early,lag_late,corr_late,lag_shift,sign_flip,stable,finding
+region,Middle East & Africa,New_Vehicle_Orders_Index,7,0.9514974396093081,32,all,0,,7,0.9514974396093081,7,True,False,sign flips over time (do not rely)
+region,Middle East & Africa,Vehicle_Inventory_Days,9,0.950000268458923,32,all,0,,9,0.950000268458923,9,True,False,sign flips over time (do not rely)
+region,Middle East & Africa,Industrial_Util_Rate_Pct,4,0.9290880536405087,32,all,0,,4,0.9290880536405087,4,True,False,sign flips over time (do not rely)
+region,Middle East & Africa,ISM_Manufacturing_PMI,4,0.9170401283483017,32,all,0,,4,0.9170401283483017,4,True,False,sign flips over time (do not rely)
+family,Electrical Assemblies,ISM_Manufacturing_PMI,3,0.9161107797711431,64,all,3,0.9699202857948785,2,0.9512219543160617,-1,False,True,stable lead/lag
+family,Hydraulic Systems,ISM_Manufacturing_PMI,4,0.9118362422110701,64,all,4,0.9713672581645867,3,0.9630367558835229,-1,False,True,stable lead/lag
+family,Electrical Assemblies,New_Vehicle_Orders_Index,3,0.9043591237477097,64,all,2,0.9670846895333711,5,0.9290317746286467,3,False,False,lag unstable over time
+region,Middle East & Africa,Auto_Production_YoY_Pct,6,0.8750065523438338,32,all,0,,6,0.8750065523438338,6,True,False,sign flips over time (do not rely)
+region,Middle East & Africa,EV_Adoption_Index,0,0.8491536475064477,32,all,0,,0,0.8491536475064477,0,True,False,sign flips over time (do not rely)
+family,Hydraulic Systems,New_Vehicle_Orders_Index,4,0.8475593828945351,64,all,4,0.9604714120602713,5,0.9112270876360983,1,False,True,stable lead/lag
+region,India,ISM_Manufacturing_PMI,1,0.8241383433861836,64,all,0,0.8605503578629703,2,0.8962858679269079,2,False,True,stable lead/lag
+region,Europe,ISM_Manufacturing_PMI,2,0.815520888263027,64,all,0,0.8668057393974756,3,0.8967171448289236,3,False,False,lag unstable over time
+region,Latin America,ISM_Manufacturing_PMI,2,0.8017742696442587,64,all,0,0.8154594946087712,3,0.8997780054393382,3,False,False,lag unstable over time
+family,Hydraulic Systems,Industrial_Util_Rate_Pct,2,0.8013109301239987,64,all,3,0.9192190117988526,2,0.878264840383142,-1,False,True,stable lead/lag
+region,North America,ISM_Manufacturing_PMI,2,0.7990212628615051,64,all,0,0.8081044973278243,3,0.8953372871374935,3,False,False,lag unstable over time
+region,India,Industrial_Util_Rate_Pct,12,-0.7983804278669647,64,all,10,-0.8578498783515662,3,0.8853535514106421,-7,True,False,sign flips over time (do not rely)
+family,Chassis & Structural,New_Vehicle_Orders_Index,12,-0.7947778415384747,64,all,12,-0.9157455472859554,8,0.6423008418128378,-4,True,False,sign flips over time (do not rely)
+powertrain,ICE,Industrial_Util_Rate_Pct,12,-0.7916071408656412,64,all,11,-0.7688082262629492,1,0.9683182879632259,-10,True,False,sign flips over time (do not rely)
+family,Chassis & Structural,Raw_Material_Cost_Index,8,-0.7893574139459623,64,all,9,-0.8800362214419895,0,-0.7427980963330804,-9,False,False,lag unstable over time
+powertrain,ICE,New_Vehicle_Orders_Index,2,0.7861510406622546,64,all,0,0.834227304705373,4,0.9503902065549897,4,False,False,lag unstable over time
+powertrain,ICE,ISM_Manufacturing_PMI,2,0.7811658575605281,64,all,2,0.80550178053317,2,0.6650211193221547,0,False,True,stable lead/lag
+powertrain,EV,EV_Adoption_Index,0,0.780263240336958,64,all,0,-0.7429061626894988,0,0.9913327954731178,0,True,False,sign flips over time (do not rely)
+family,Powertrain Components,New_Vehicle_Orders_Index,3,0.7795514366063041,64,all,0,0.8198408692163233,5,0.9802598885031828,5,False,False,lag unstable over time
+family,Electrical Assemblies,Industrial_Util_Rate_Pct,12,-0.7760373884309456,64,all,12,-0.873174835064453,2,0.8887871054840405,-10,True,False,sign flips over time (do not rely)
+region,Asia Pacific,ISM_Manufacturing_PMI,2,0.7636221539355292,64,all,0,0.8533674934200614,3,0.8036660483853455,3,False,False,lag unstable over time
+family,Chassis & Structural,Auto_Production_YoY_Pct,4,0.7591114848749771,64,all,4,0.7715014789175543,6,0.9266848978310015,2,False,True,stable lead/lag
+region,Europe,Industrial_Util_Rate_Pct,12,-0.7587353035623597,64,all,10,-0.8551217305883554,3,0.8916889397423093,-7,True,False,sign flips over time (do not rely)
+region,North America,Industrial_Util_Rate_Pct,12,-0.7422898197989971,64,all,10,-0.8307141881272094,3,0.9179292760127997,-7,True,False,sign flips over time (do not rely)
+region,Asia Pacific,New_Vehicle_Orders_Index,3,0.7398374279532844,64,all,0,0.8943681481045972,6,0.9253385249226525,6,False,False,lag unstable over time
+family,Thermal Management,New_Vehicle_Orders_Index,12,-0.7391966992506097,64,all,12,-0.8536302521316521,7,0.8203050637069286,-5,True,False,sign flips over time (do not rely)
+region,Asia Pacific,Industrial_Util_Rate_Pct,12,-0.7389754530932362,64,all,10,-0.8288601174499969,3,0.9123537015518015,-7,True,False,sign flips over time (do not rely)
+region,India,New_Vehicle_Orders_Index,2,0.738500963179718,64,all,0,0.8796103365505167,5,0.9177180636809619,5,False,False,lag unstable over time
+family,Thermal Management,Auto_Production_YoY_Pct,4,0.7379772843736777,64,all,4,0.7970625083225384,5,0.9312509721527181,1,False,True,stable lead/lag
+region,Europe,New_Vehicle_Orders_Index,3,0.7292239927148495,64,all,0,0.8865837961797389,6,0.930364698195045,6,False,False,lag unstable over time
+powertrain,EV,Industrial_Util_Rate_Pct,3,0.725892166816149,64,all,12,-0.8632483390756381,4,0.5860319564129232,-8,True,False,sign flips over time (do not rely)
+region,Latin America,Industrial_Util_Rate_Pct,12,-0.7253980172446486,64,all,10,-0.829005936077276,3,0.9124161034484125,-7,True,False,sign flips over time (do not rely)
+family,Precision Machined Parts,ISM_Manufacturing_PMI,3,0.7241166777892254,64,all,2,0.7681606670136648,3,0.9548845207490259,1,False,True,stable lead/lag
+all,All,ISM_Manufacturing_PMI,2,0.7211784659099248,64,all,0,0.7610128248793963,3,0.8910339910386623,3,False,False,lag unstable over time
+family,Precision Machined Parts,Industrial_Util_Rate_Pct,3,0.7187328470613308,64,all,11,-0.6585650365414344,3,0.9033106691959745,-8,True,False,sign flips over time (do not rely)
+family,Chassis & Structural,Fuel_Price_Index,0,-0.7113335436843775,64,all,0,-0.758743479040492,4,-0.689444838591585,4,False,False,lag unstable over time
+region,Asia Pacific,Auto_Production_YoY_Pct,4,0.7106318599362332,64,all,4,0.7469812213186007,4,0.8261560967140265,0,False,True,stable lead/lag
+family,Thermal Management,Raw_Material_Cost_Index,10,-0.7065631255867413,64,all,10,-0.7903063080560171,0,-0.6987236795855587,-10,False,False,lag unstable over time
+region,Middle East & Africa,Fuel_Price_Index,1,-0.7018766980507062,32,all,0,,1,-0.7018766980507062,1,True,False,sign flips over time (do not rely)
+powertrain,Universal,ISM_Manufacturing_PMI,2,0.7014188203927507,64,all,0,0.7610661591809089,3,0.8542077506548658,3,False,False,lag unstable over time
+family,Chassis & Structural,ISM_Manufacturing_PMI,12,-0.7009309293676246,64,all,12,-0.810442919558204,3,0.6738385395946695,-9,True,False,sign flips over time (do not rely)
+powertrain,Universal,Auto_Production_YoY_Pct,4,0.6966544700973387,64,all,4,0.7669271428900545,5,0.8390666825349931,1,False,True,stable lead/lag
+family,Brake & Safety Systems,Auto_Production_YoY_Pct,3,0.6932266015107131,64,all,3,0.8085625827229764,0,-0.5519508394180493,-3,True,False,sign flips over time (do not rely)
+all,All,Auto_Production_YoY_Pct,4,0.692554752762177,64,all,4,0.7734126940384447,5,0.8749538434566454,1,False,True,stable lead/lag
+family,Powertrain Components,ISM_Manufacturing_PMI,3,0.6904708223098303,64,all,2,0.7871340214652002,2,0.8325947492522827,0,False,True,stable lead/lag
+region,Middle East & Africa,Raw_Material_Cost_Index,0,-0.6813363497344851,32,all,0,,0,-0.6813363497344851,0,True,False,sign flips over time (do not rely)
+region,Latin America,New_Vehicle_Orders_Index,3,0.677813500342333,64,all,0,0.8575874299248164,6,0.9459979887501615,6,False,False,lag unstable over time
+region,India,Auto_Production_YoY_Pct,5,0.6698506913977704,64,all,5,0.7285211180597394,5,0.8950035621719115,0,False,True,stable lead/lag
+region,North America,New_Vehicle_Orders_Index,2,0.6697812730415519,64,all,0,0.8418977103951503,6,0.9383321086760447,6,False,False,lag unstable over time
+powertrain,Universal,New_Vehicle_Orders_Index,3,0.6688450705393053,64,all,0,0.8081726434152599,6,0.9605048009547408,6,False,False,lag unstable over time
+region,Europe,Auto_Production_YoY_Pct,5,0.6687934906276924,64,all,5,0.7337794238114916,5,0.8908404805006914,0,False,True,stable lead/lag
+all,All,Industrial_Util_Rate_Pct,12,-0.6630749464867671,64,all,9,-0.819526078571832,3,0.9176112471458687,-6,True,False,sign flips over time (do not rely)
+family,Powertrain Components,Industrial_Util_Rate_Pct,12,-0.6630612761886197,64,all,11,-0.802163018535178,2,0.9635567734327475,-9,True,False,sign flips over time (do not rely)
+powertrain,ICE,Auto_Production_YoY_Pct,4,0.6628429496962618,64,all,5,0.7127736175059697,2,0.59588341372372,-3,False,False,lag unstable over time
+family,Powertrain Components,Auto_Production_YoY_Pct,5,0.6627779496108162,64,all,5,0.7340658381643999,4,0.7829542279720105,-1,False,True,stable lead/lag
+all,All,New_Vehicle_Orders_Index,3,0.6608046416015569,64,all,0,0.8049952815700184,6,0.9450737529331782,6,False,False,lag unstable over time
+powertrain,Universal,Industrial_Util_Rate_Pct,12,-0.6581562916564331,64,all,9,-0.814690086175835,3,0.9374252473757153,-6,True,False,sign flips over time (do not rely)
+family,Precision Machined Parts,New_Vehicle_Orders_Index,3,0.6541288043066517,64,all,1,0.7657060259963568,6,0.9237122911225764,5,False,False,lag unstable over time
+family,Thermal Management,ISM_Manufacturing_PMI,0,0.6497115810342411,64,all,12,-0.6510838534727197,3,0.8641366018337446,-9,True,False,sign flips over time (do not rely)
+family,Thermal Management,Vehicle_Inventory_Days,11,0.6469616972659897,64,all,12,0.5826061634141548,10,0.969353686369381,-2,False,True,stable lead/lag
+region,North America,Auto_Production_YoY_Pct,5,0.6459079878946653,64,all,5,0.7353133130364099,5,0.8735399476729668,0,False,True,stable lead/lag
+family,Brake & Safety Systems,Fuel_Price_Index,0,-0.6421629852335902,64,all,0,-0.7472756618477769,2,-0.8597120445944809,2,False,True,stable lead/lag
+region,Latin America,Auto_Production_YoY_Pct,4,0.6404384420768485,64,all,4,0.7303452966635895,5,0.8525116188198728,1,False,True,stable lead/lag
+family,Hydraulic Systems,Raw_Material_Cost_Index,3,0.6369354535116838,64,all,0,0.9460995136319291,6,0.44544015119154584,6,False,False,lag unstable over time
+family,Hydraulic Systems,Vehicle_Inventory_Days,0,-0.6335240914134705,64,all,0,-0.9277287042297155,8,0.8881027728997551,8,True,False,sign flips over time (do not rely)
+family,Thermal Management,Fuel_Price_Index,1,-0.6301831011897094,64,all,0,-0.5949523062349685,2,-0.6871552065092116,2,False,True,stable lead/lag
+family,Electrical Assemblies,Raw_Material_Cost_Index,1,0.6162472157535865,64,all,0,0.9048207748897078,6,0.45068072134832005,6,False,False,lag unstable over time
+family,Brake & Safety Systems,New_Vehicle_Orders_Index,12,-0.6100435054712057,64,all,11,-0.8663383774443539,0,-0.6932371916959033,-11,False,False,lag unstable over time
+family,Electrical Assemblies,Auto_Production_YoY_Pct,0,-0.6099299642723012,64,all,0,-0.8655771782011622,4,0.8699539722636888,4,True,False,sign flips over time (do not rely)
+powertrain,EV,New_Vehicle_Orders_Index,4,0.6057759094399693,64,all,2,0.9495930619599755,6,0.6471502570536773,4,False,False,lag unstable over time
+family,Thermal Management,Industrial_Util_Rate_Pct,9,-0.60465700929777,64,all,8,-0.8416136795388806,4,0.7887926906207632,-4,True,False,sign flips over time (do not rely)
+family,Brake & Safety Systems,Raw_Material_Cost_Index,7,-0.5981290265780465,64,all,8,-0.8805657819434921,0,-0.7746067997921353,-8,False,False,lag unstable over time
+region,India,Raw_Material_Cost_Index,12,-0.5866185593796076,64,all,12,-0.6420319924038854,0,-0.5039341099391597,-12,False,False,lag unstable over time
+family,Hydraulic Systems,Auto_Production_YoY_Pct,0,-0.5856061804207272,64,all,0,-0.9386883934751012,5,0.8045818977082937,5,True,False,sign flips over time (do not rely)
+family,Chassis & Structural,Vehicle_Inventory_Days,10,0.5709728558787092,64,all,12,0.6402354778057531,11,0.9460807401112011,-1,False,True,stable lead/lag
+family,Hydraulic Systems,Fuel_Price_Index,12,-0.533242225824739,64,all,12,-0.913396676392785,0,-0.5801610684465877,-12,False,False,lag unstable over time
+family,Electrical Assemblies,Vehicle_Inventory_Days,0,-0.5303038359067715,64,all,0,-0.7427175978095494,7,0.938743087998287,7,True,False,sign flips over time (do not rely)
+family,Brake & Safety Systems,ISM_Manufacturing_PMI,12,-0.529614644937028,64,all,12,-0.8200050603475552,10,0.36625257899048747,-2,True,False,sign flips over time (do not rely)
+powertrain,EV,Auto_Production_YoY_Pct,0,-0.5131594452621795,64,all,0,-0.7932615923278977,5,0.9636704316421122,5,True,False,sign flips over time (do not rely)
+region,Europe,Raw_Material_Cost_Index,12,-0.5120659337805705,64,all,12,-0.6112751207056984,0,-0.5989223395603184,-12,False,False,lag unstable over time
+region,North America,Raw_Material_Cost_Index,12,-0.5038183801296092,64,all,11,-0.5775407549645627,0,-0.6075237638310154,-11,False,False,lag unstable over time
+family,Precision Machined Parts,Auto_Production_YoY_Pct,4,0.4976501564794265,64,all,4,0.6725281568149887,5,0.8503133629855041,1,False,True,stable lead/lag
+family,Chassis & Structural,Industrial_Util_Rate_Pct,8,-0.4972276048207369,64,all,8,-0.7892285015639492,5,0.6433508517138332,-3,True,False,sign flips over time (do not rely)
+powertrain,ICE,Raw_Material_Cost_Index,0,0.49410669657286155,64,all,0,0.5912105675045982,5,0.8494142906861128,5,False,False,lag unstable over time
+powertrain,EV,ISM_Manufacturing_PMI,4,0.49231332541718986,64,all,2,0.9450694604149145,2,0.8852752207061637,0,False,True,stable lead/lag
+powertrain,ICE,Fuel_Price_Index,12,-0.48628057926153073,64,all,12,-0.6722992078877288,0,-0.7378902431172859,-12,False,False,lag unstable over time
+region,Latin America,Raw_Material_Cost_Index,12,-0.48266279787350347,64,all,11,-0.5587913581224039,0,-0.6018079365535477,-11,False,False,lag unstable over time
+family,Precision Machined Parts,EV_Adoption_Index,0,0.4810826381837863,64,all,1,-0.5797802329952615,0,0.8325965180413869,-1,True,False,sign flips over time (do not rely)
+family,Electrical Assemblies,Fuel_Price_Index,12,-0.4744356493256759,64,all,12,-0.8823640660230386,0,-0.6202110764728352,-12,False,False,lag unstable over time
+family,Powertrain Components,Raw_Material_Cost_Index,0,0.47251615774880745,64,all,0,0.6481637374812524,6,0.6566185969698553,6,False,False,lag unstable over time
+region,Asia Pacific,Raw_Material_Cost_Index,12,-0.4605648941604473,64,all,12,-0.5630693447836352,0,-0.598437374459448,-12,False,False,lag unstable over time
+region,India,Fuel_Price_Index,12,-0.44943538157163326,64,all,11,-0.6285964170381556,1,-0.6841025064828381,-10,False,False,lag unstable over time
+region,North America,Vehicle_Inventory_Days,12,0.4466576533073105,64,all,12,0.27741744767089577,9,0.9157414642812137,-3,False,False,lag unstable over time
+region,Latin America,Vehicle_Inventory_Days,12,0.4383554902039454,64,all,12,0.28243939479652286,9,0.8901304413982316,-3,False,False,lag unstable over time
+region,India,Vehicle_Inventory_Days,12,0.4349657623353852,64,all,12,0.3212495894928897,8,0.934780444370766,-4,False,False,lag unstable over time
+family,Brake & Safety Systems,Vehicle_Inventory_Days,9,0.4142875637497783,64,all,10,0.6540292657759215,2,-0.741159462995643,-8,True,False,sign flips over time (do not rely)
+region,North America,Fuel_Price_Index,1,-0.4135445751022973,64,all,11,-0.5838071797916466,1,-0.6934715643642346,-10,False,False,lag unstable over time
+region,Latin America,Fuel_Price_Index,12,-0.4076245836252278,64,all,11,-0.6044294856379255,1,-0.6957752412415892,-10,False,False,lag unstable over time
+region,Europe,Fuel_Price_Index,12,-0.40361941805706975,64,all,11,-0.6517710002958789,1,-0.7160468129786844,-10,False,False,lag unstable over time
+all,All,Raw_Material_Cost_Index,12,-0.3953649861535763,64,all,10,-0.5651300157779268,0,-0.6018033520591267,-10,False,False,lag unstable over time
+region,Europe,Vehicle_Inventory_Days,12,0.39185546673460536,64,all,0,-0.31884729928533123,9,0.9249638858010761,9,True,False,sign flips over time (do not rely)
+powertrain,ICE,Vehicle_Inventory_Days,0,-0.3890832755124417,64,all,0,-0.3848225998251624,7,0.666321191623303,7,True,False,sign flips over time (do not rely)
+family,Powertrain Components,Vehicle_Inventory_Days,0,-0.37725123981851855,64,all,0,-0.4277217094808737,7,0.8612931732799836,7,True,False,sign flips over time (do not rely)
+powertrain,Universal,Raw_Material_Cost_Index,12,-0.3745957751348824,64,all,10,-0.5590211799802799,0,-0.6245521499708021,-10,False,False,lag unstable over time
+all,All,Fuel_Price_Index,0,-0.36275306706918575,64,all,11,-0.542642965606709,1,-0.7239894513441572,-10,False,False,lag unstable over time
+powertrain,Universal,Fuel_Price_Index,0,-0.3544326256934455,64,all,11,-0.5400777402695358,1,-0.7659243340300764,-10,False,False,lag unstable over time
+powertrain,EV,Raw_Material_Cost_Index,3,0.35145915454819454,64,all,0,0.8506613904673805,0,-0.5378267565762228,0,True,False,sign flips over time (do not rely)
+region,Asia Pacific,Fuel_Price_Index,1,-0.34193208011007875,64,all,11,-0.6265794160567904,1,-0.7873836608128418,-10,False,False,lag unstable over time
+powertrain,EV,Vehicle_Inventory_Days,6,-0.33360087595154997,64,all,0,-0.6956040537020654,10,0.9591534926029897,10,True,False,sign flips over time (do not rely)
+powertrain,ICE,EV_Adoption_Index,12,-0.33216137398289936,64,all,1,-0.5806443726584862,12,-0.42779727182452015,11,False,False,lag unstable over time
+family,Powertrain Components,EV_Adoption_Index,0,0.3320693444325697,64,all,1,-0.5645682261115087,0,0.6619017566122735,-1,True,False,sign flips over time (do not rely)
+all,All,Vehicle_Inventory_Days,11,0.3307422160419531,64,all,12,0.283691683282401,9,0.9232206323705311,-3,False,False,lag unstable over time
+region,Asia Pacific,Vehicle_Inventory_Days,12,0.3067283043579201,64,all,0,-0.2808012128333923,9,0.9045600423037514,9,True,False,sign flips over time (do not rely)
+powertrain,EV,Fuel_Price_Index,6,0.3011097931456604,64,all,12,-0.8138498976666435,3,-0.4925222657686145,-9,False,False,lag unstable over time
+family,Precision Machined Parts,Vehicle_Inventory_Days,0,-0.2995622779843914,64,all,6,-0.40486421772144043,8,0.9138496885843145,2,True,False,sign flips over time (do not rely)
+powertrain,Universal,Vehicle_Inventory_Days,11,0.29091923348187754,64,all,12,0.27572867621381636,9,0.8997647247823354,-3,False,False,lag unstable over time
+family,Brake & Safety Systems,Industrial_Util_Rate_Pct,7,-0.28991312158840565,64,all,7,-0.8147088160675262,6,0.6234651430987735,-1,True,False,sign flips over time (do not rely)
+family,Electrical Assemblies,EV_Adoption_Index,0,0.2849173891337153,64,all,1,-0.8224335055330131,0,0.8164648428307134,-1,True,False,sign flips over time (do not rely)
+all,All,EV_Adoption_Index,2,0.27753296267509586,64,all,0,-0.4416155513154726,0,0.821542583442302,0,True,False,sign flips over time (do not rely)
+powertrain,Universal,EV_Adoption_Index,2,0.2635433490045521,64,all,0,-0.4458498799825142,0,0.7746188168209582,0,True,False,sign flips over time (do not rely)
+family,Hydraulic Systems,EV_Adoption_Index,0,0.2324041188182049,64,all,1,-0.9103483449231773,0,0.7796172296251838,-1,True,False,sign flips over time (do not rely)
+family,Chassis & Structural,EV_Adoption_Index,12,0.22346565110963298,64,all,4,0.3677653661416825,2,0.9428698884783691,-2,False,False,lag unstable over time
+family,Precision Machined Parts,Fuel_Price_Index,12,-0.22086840833974894,64,all,12,-0.6578383012869199,0,-0.604105202387352,-12,False,False,lag unstable over time
+family,Precision Machined Parts,Raw_Material_Cost_Index,2,0.22081134385728513,64,all,0,0.5493321512646498,0,-0.5220579754541721,0,True,False,sign flips over time (do not rely)
+family,Powertrain Components,Fuel_Price_Index,6,0.20130256053293025,64,all,12,-0.6835019925179202,0,-0.7607092838639646,-12,False,False,lag unstable over time
+region,Europe,EV_Adoption_Index,2,0.18802723475582517,64,all,0,-0.5592847999421353,0,0.8401628091219943,0,True,False,sign flips over time (do not rely)
+region,Latin America,EV_Adoption_Index,2,0.1585994549393096,64,all,0,-0.5189197516791003,0,0.7946700354095083,0,True,False,sign flips over time (do not rely)
+family,Brake & Safety Systems,EV_Adoption_Index,3,0.14890440929833548,64,all,4,0.47609018496779265,12,-0.23049468230546977,8,True,False,sign flips over time (do not rely)
+region,North America,EV_Adoption_Index,2,0.14654805966537499,64,all,0,-0.48836998035490986,0,0.8232269734257699,0,True,False,sign flips over time (do not rely)
+region,Asia Pacific,EV_Adoption_Index,2,0.1447231646156569,64,all,0,-0.5574671919476362,0,0.7674742902851327,0,True,False,sign flips over time (do not rely)
+family,Thermal Management,EV_Adoption_Index,4,0.10886972397183853,64,all,0,-0.21500463728439398,1,0.9149083095050302,1,True,False,sign flips over time (do not rely)
+region,India,EV_Adoption_Index,2,0.10085049978959999,64,all,0,-0.5305923399620155,0,0.828842815296966,0,True,False,sign flips over time (do not rely)
