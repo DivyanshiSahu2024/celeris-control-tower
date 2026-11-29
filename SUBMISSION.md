@@ -16,10 +16,10 @@ Celeris Planning Control Tower: cleaned data, error-vs-event anomaly register, 1
 **Honest limits.** Aggregate level swings between backtest origins (−6% / +10%) because the trend changed; the forecast shows a rebound to early 2027 driven by the PMI/orders cycle. No price pull-forward is assumed for the Jan-2027/2028 increases (history shows none without an announcement). The Orion shutdown effect is an assumption (Nexon strike analogue).
 
 ## Demo Link
-<paste your deployed Streamlit URL here – see "Create the demo link" below>
+https://celeris-control-tower-by-missengineer.streamlit.app/
 
 ## Repository URL
-<paste your GitHub URL here – see "Create the repository" below>
+https://github.com/DivyanshiSahu2024/celeris-control-tower
 
 ## Source Code
 Upload `celeris_source_code.zip` (≈28 MB, includes code, tests, raw data, clean data and outputs).
